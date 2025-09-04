@@ -1,0 +1,111 @@
+.main{
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    height: 100vh;
+    background-image: url('https://i.ytimg.com/vi/n2ZfESR-WBs/maxresdefault.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;  
+}
+.inner{
+    background-color: rgba(19, 19, 20, 0.671);
+    height: 500px;
+    width: 400px;
+    padding: 20px 2%;
+    border: 1px solid white;
+    border-radius: 50px;
+    background-image: url();
+}
+.search{
+    /* background-color: red; */
+    height:60px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.search input{
+    width: 270px;
+    height: 35px;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid gray;
+    font-size: 16px;
+    padding: 15px;
+}
+.search img{
+    width: 30px;
+    border-radius: 20px;
+    height: fit-content;
+    padding: 5px ;
+}
+.search button{
+    border-radius: 25px;
+    width: 40px;
+    outline: none;
+    border:1px solid gray;
+    cursor: pointer;
+   
+}
+
+/* Main data  */
+
+.maindata{
+    /* background-color: red; */
+    /* height: 250px; */
+
+    width: 100%;
+    padding: 0px 26%;
+}
+.maindata img{
+    height: 170px;
+}
+.maindata h2{
+    font-size: 40px;
+    color: white;
+    /* padding-left: 5px; */
+}
+.maindata .temp{
+    padding-left: 25px;
+}
+.maindata h2 span{
+    font-size: 18px;
+    /* background-color: blue; */
+    position: relative;
+    top: -22px;
+}
+/* footer  */
+
+.foot{
+    /* background-color: red; */
+    width: 100%;
+    height: 100px;
+   display: flex;
+   justify-content: space-between;
+   gap: 14px;
+   /* padding: 15px;   */
+}
+.humidty{
+    /* background-color: blue; */
+    width: 49%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+}
+.windspeed{
+    /* background-color: yellow; */
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+}
